@@ -8,14 +8,15 @@ import { ResumeHeader } from "@/components/resume/ResumeHeader";
 import { ResumeExperience } from "@/components/resume/ResumeExperience";
 import { ResumeEducation } from "@/components/resume/ResumeEducation";
 import { ResumeSkills } from "@/components/resume/ResumeSkills";
+import { ResumeProjects } from "@/components/resume/ResumeProjects";
 import { ResumeCertifications } from "@/components/resume/ResumeCertifications";
 
 export default function ResumePage() {
   return (
-    <main className="min-h-screen px-6 pt-32 pb-20 print:pt-0 print:px-0">
+    <div className="min-h-screen px-6 pt-32 pb-20 print:pt-0 print:px-0">
       <div className="max-w-3xl mx-auto">
         {/* Toolbar — hidden when printing */}
-        <div className="flex items-center justify-between mb-8 print:hidden">
+        <div className="flex flex-wrap items-center justify-between gap-4 mb-8 print:hidden">
           <Link
             href="/#home"
             className="flex items-center gap-2 text-sm text-[var(--color-text-muted)] hover:text-[var(--color-text-primary)] transition-colors"
@@ -27,7 +28,7 @@ export default function ResumePage() {
             onClick={() => window.print()}
             className="flex items-center gap-2 rounded-[var(--radius-pill)] bg-[var(--color-accent)] px-5 py-2.5 text-sm font-medium text-white hover:bg-[var(--color-accent-soft)] transition-colors"
           >
-            <Printer size={16} /> Download CV
+            <Printer size={16} /> Print / Save as PDF
           </button>
         </div>
 
@@ -49,9 +50,10 @@ export default function ResumePage() {
           <ResumeExperience />
           <ResumeEducation />
           <ResumeSkills />
+          <ResumeProjects />
           <ResumeCertifications />
         </motion.div>
       </div>
-    </main>
+    </div>
   );
 }
