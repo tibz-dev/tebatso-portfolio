@@ -13,8 +13,14 @@ export const EDUCATION: EducationEntry[] = [
     degree: "BSc in Information Technology",
     institution: "North-West University",
     location: "South Africa",
-    status: "Final Year",
-    note: "Planning to pursue Honours after graduation.",
+    status: "2026",
+  },
+  {
+    id: "makoma",
+    degree: "Admission to Bachelor's Degree",
+    institution: "Makoma High School",
+    location: "South Africa",
+    status: "2021",
   },
 ];
 
