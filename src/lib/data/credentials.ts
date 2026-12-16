@@ -35,6 +35,7 @@ export type CertificationEntry = {
 };
 
 export const CERTIFICATIONS: CertificationEntry[] = [
+  { id: "datacamp-ai-ethics", title: "AI Ethics", issuer: "DataCamp", issued: "Aug 2025" },
   {
     id: "oci-ai-foundations",
     title: "Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate",
