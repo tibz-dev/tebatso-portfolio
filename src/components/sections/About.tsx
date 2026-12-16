@@ -32,9 +32,7 @@ export function About() {
 
           <div className="mt-8 space-y-5 text-[var(--color-text-muted)] leading-relaxed">
             <p>
-              I'm a South African software engineer and full-stack developer,
-              currently completing a BSc in Information Technology at
-              North-West University. My strongest day-to-day stack is C#,
+              I'm a South African software developer and BSc Information Technology graduate from North-West University. My strongest day-to-day stack is C#,
               ASP.NET Core, Angular, TypeScript, Entity Framework Core, and SQL
               Server.
             </p>
@@ -47,8 +45,7 @@ export function About() {
             <p>
               I also build independent products and client applications across
               .NET, Java/Spring Boot, React/Next.js, and desktop development.
-              Cloud and AI are areas I'm deliberately growing into through
-              projects rather than treating them as titles I've already earned.
+              I value maintainable software, practical problem-solving, and taking client projects from requirements through deployment.
             </p>
           </div>
         </motion.div>
