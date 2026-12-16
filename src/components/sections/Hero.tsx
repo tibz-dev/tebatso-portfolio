@@ -60,10 +60,7 @@ export function Hero() {
           variants={fadeUp}
           className="mt-6 max-w-2xl text-lg leading-relaxed text-[var(--color-text-muted)]"
         >
-          .NET Software Engineer and Full-Stack Developer building backend APIs,
-          enterprise systems, and modern web applications with C#, ASP.NET
-          Core, Angular, TypeScript, and SQL. Currently completing a BSc in
-          Information Technology at North-West University.
+          Software Developer, .NET Developer and Full-Stack Developer building RESTful APIs, enterprise applications and business software with C#, ASP.NET Core, Angular, React, TypeScript and SQL. BSc Information Technology graduate from North-West University.
         </motion.p>
 
         <motion.div
