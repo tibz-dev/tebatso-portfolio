@@ -1,10 +1,10 @@
 import { Section } from "./Section";
 import { CERTIFICATIONS, LINKEDIN_CERTIFICATIONS_URL } from "@/lib/data/credentials";
 
-const RESUME_CERT_LIMIT = 8;
+const CV_CERT_IDS = ["hackerrank-swe-intern", "hackerrank-react", "datacamp-ai-ethics", "alison-scrum-po"];
 
 export function ResumeCertifications() {
-  const shown = CERTIFICATIONS.slice(0, RESUME_CERT_LIMIT);
+  const shown = CV_CERT_IDS.flatMap((id) => CERTIFICATIONS.filter((cert) => cert.id === id));
   const remaining = CERTIFICATIONS.length - shown.length;
 
   return (

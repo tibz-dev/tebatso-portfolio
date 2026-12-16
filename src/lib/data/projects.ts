@@ -2,6 +2,40 @@ import type { Project } from "@/types";
 
 export const PROJECTS: Project[] = [
   {
+    id: "cpu-scheduling",
+    category: "enterprise-system",
+    title: "CPU Scheduling Algorithm Simulator",
+    tagline: "A university research simulator comparing FCFS, SRTF and Round Robin on audio and video processing workloads.",
+    status: "University Research Project",
+    overview: "A C#/.NET 8 scheduling simulator designed to compare CPU scheduling algorithms with reproducible workloads and statistical exports.",
+    problem: "Comparing scheduling policies requires consistent, measurable workloads and reproducible experimentation.",
+    solution: "Implemented FCFS, SRTF and Round Robin scheduling, a WPF interface, a console experiment runner, MSTest coverage and CSV export.",
+    architecture: "C#/.NET 8 WPF application with an experiment runner, seeded workloads, MSTest and CSV output.",
+    technologies: ["C#", ".NET 8", "WPF", "MSTest", "CSV"],
+    features: ["FCFS, SRTF and Round Robin comparisons", "Waiting, turnaround and response time measurements", "Makespan analysis", "75 reproducible experiment runs", "CSV export"],
+    gallery: [],
+    githubUrl: "https://github.com/tibz-dev/cpu-scheduling-simulator",
+    futureImprovements: [],
+  },
+  {
+    id: "conference-management-tool",
+    category: "enterprise-system",
+    title: "Conference Management Tool (CMT)",
+    tagline: "Academic conference platform covering submission, peer review, decisions, registrations and session planning.",
+    status: "Backend Lead",
+    overview: "Led backend development for a platform supporting academic conferences end to end, from calls for papers to reporting.",
+    problem: "Conference organisers need coordinated workflows for authors, reviewers, registrations and programme management.",
+    solution: "Led development of backend capabilities and deployed the API to AWS EC2 with Docker, Nginx, SSL access and Swagger/OpenAPI documentation.",
+    architecture: "REST API deployed on AWS EC2 using Docker and Nginx as a reverse proxy, with Swagger/OpenAPI documentation routing.",
+    technologies: ["REST APIs", "Swagger/OpenAPI", "Docker", "Nginx", "AWS EC2"],
+    features: ["Call for papers and author submissions", "Reviewer assignment and peer review", "Decision workflows", "Registration and session programme", "Reporting", "AWS EC2 API deployment"],
+    gallery: [],
+    liveUrl: "https://conference-management-tool-nine.vercel.app/",
+    githubUrl: "https://github.com/Waynemusawakhe/Conference-Management-Tool",
+    futureImprovements: [],
+  },
+
+  {
     id: "quotesnap",
     category: "enterprise-system",
     title: "QuoteSnap — Quotes & Invoicing SaaS",
@@ -42,7 +76,7 @@ export const PROJECTS: Project[] = [
       "System email workflows through Brevo",
     ],
     gallery: [],
-    liveUrl: "https://www.qoutesnap.co.za/",
+    liveUrl: "https://www.quotesnap.co.za/",
     githubUrl: "https://github.com/tibz-dev/QuoteSnap",
     futureImprovements: [
       "Expand automated end-to-end coverage for billing and document workflows",
@@ -84,6 +118,7 @@ export const PROJECTS: Project[] = [
     ],
     gallery: [],
     githubUrl: "https://github.com/tibz-dev/payrail-api",
+    liveUrl: "https://payrail-api-ia1p.onrender.com/swagger-ui/index.html",
     futureImprovements: [
       "Integrate a real payment provider",
       "Introduce idempotency and robust webhook retry handling",

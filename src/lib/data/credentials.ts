@@ -13,8 +13,14 @@ export const EDUCATION: EducationEntry[] = [
     degree: "BSc in Information Technology",
     institution: "North-West University",
     location: "South Africa",
-    status: "Final Year",
-    note: "Planning to pursue Honours after graduation.",
+    status: "2026",
+  },
+  {
+    id: "makoma",
+    degree: "Admission to Bachelor's Degree",
+    institution: "Makoma High School",
+    location: "South Africa",
+    status: "2021",
   },
 ];
 
@@ -29,6 +35,7 @@ export type CertificationEntry = {
 };
 
 export const CERTIFICATIONS: CertificationEntry[] = [
+  { id: "datacamp-ai-ethics", title: "AI Ethics", issuer: "DataCamp", issued: "Aug 2025" },
   {
     id: "oci-ai-foundations",
     title: "Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate",
