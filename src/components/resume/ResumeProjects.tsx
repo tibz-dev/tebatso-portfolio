@@ -15,7 +15,8 @@ export function ResumeProjects() {
             <p className="mt-1 text-xs text-[var(--color-text-muted)] print:text-gray-700">{project.technologies.join(", ")}</p>
             <div className="mt-1 flex flex-wrap gap-3 text-xs">
               {project.githubUrl && <a className="underline" href={project.githubUrl}>Source code</a>}
-              {project.liveUrl && <a className="underline" href={project.liveUrl}>Live project / API</a>}
+              {project.apiUrl && <a className="underline" href={project.apiUrl}>Backend API</a>}
+              {project.liveUrl && <a className="underline" href={project.liveUrl}>Live project</a>}
             </div>
           </article>
         ))}
