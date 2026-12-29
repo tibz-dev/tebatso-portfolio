@@ -115,8 +115,8 @@ export function ProjectCard({ project, index, onOpen }: ProjectCardProps) {
           )}
         </div>
 
-        {(project.githubUrl || project.liveUrl) && (
-          <div className="relative z-20 mt-5 flex items-center gap-4 border-t border-[var(--color-glass-border)] pt-5">
+        {(project.githubUrl || project.liveUrl || project.apiUrl) && (
+          <div className="relative z-20 mt-5 flex flex-wrap items-center gap-4 border-t border-[var(--color-glass-border)] pt-5">
             {project.githubUrl && (
               <a
                 href={project.githubUrl}
@@ -129,6 +129,11 @@ export function ProjectCard({ project, index, onOpen }: ProjectCardProps) {
               </a>
             )}
 
+            {project.apiUrl && (
+              <a href={project.apiUrl} target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 text-xs text-[var(--color-text-muted)] hover:text-[var(--color-text-primary)]">
+                <ExternalLink size={14} /> API
+              </a>
+            )}
             {project.liveUrl && (
               <a
                 href={project.liveUrl}
