@@ -118,7 +118,8 @@ export const PROJECTS: Project[] = [
     ],
     gallery: [],
     githubUrl: "https://github.com/tibz-dev/payrail-api",
-    liveUrl: "https://payrail-api-ia1p.onrender.com/swagger-ui/index.html",
+    liveUrl: "https://payrail.tebatsoseshayi.co.za/",
+    apiUrl: "https://apipayrail.tebatsoseshayi.co.za/",
     futureImprovements: [
       "Integrate a real payment provider",
       "Introduce idempotency and robust webhook retry handling",
