@@ -23,5 +23,6 @@ export type Project = {
   gallery?: string[];
   githubUrl?: string;
   liveUrl?: string;
+  apiUrl?: string;
   futureImprovements: string[];
 };
