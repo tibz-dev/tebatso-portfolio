@@ -161,6 +161,11 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
                     </a>
                   )}
 
+                  {project.apiUrl && (
+                    <a href={project.apiUrl} target="_blank" rel="noopener noreferrer" className="glass flex items-center gap-1.5 rounded-full px-4 py-2 text-sm text-[var(--color-text-primary)] hover:bg-white/10">
+                      <ExternalLink size={14} /> Backend API
+                    </a>
+                  )}
                   {project.liveUrl && (
                     <a
                       href={project.liveUrl}
